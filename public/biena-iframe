@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, user-scalable=no"
+        />
+        <meta name="description" content="Stream" />
+        
+    <link
+      rel="alternate"
+      type="application/json+oembed"
+      href="https://customer-svk0xku11q9xj4hm.cloudflarestream.com/oembed?url=https%3A%2F%2Fcustomer-svk0xku11q9xj4hm.cloudflarestream.com%2F24db0ca281a06991864db63b9d71df8b%2Fiframe%3Fmuted%3Dtrue%26loop%3Dtrue%26autoplay%3Dtrue%26poster%3Dhttps%253A%252F%252Fcustomer-svk0xku11q9xj4hm.cloudflarestream.com%252F24db0ca281a06991864db63b9d71df8b%252Fthumbnails%252Fthumbnail.jpg"
+    />
+  
+        <title>Stream</title>
+        <style>
+          html,
+          body {
+            height: 100%;
+          }
+
+          body {
+            margin: 0px;
+            overflow: hidden;
+          }
+        </style>
+      </head>
+      <body>
+        <stream
+          width="100%" height="100%" src="24db0ca281a06991864db63b9d71df8b" cmcd autoplay controls loop muted poster="https://customer-svk0xku11q9xj4hm.cloudflarestream.com/24db0ca281a06991864db63b9d71df8b/thumbnails/thumbnail.jpg" customer-domain-prefix="customer-svk0xku11q9xj4hm"
+        ></stream>
+        <script
+          data-cfasync="false"
+          defer=""
+          type="text/javascript"
+          src="https://customer-svk0xku11q9xj4hm.cloudflarestream.com/embed/sdk-iframe-integration.fla9.latest.js?video=24db0ca281a06991864db63b9d71df8b"
+        ></script>
+      </body>
+    </html>

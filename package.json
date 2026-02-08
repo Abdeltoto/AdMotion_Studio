@@ -1,0 +1,29 @@
+{
+  "name": "admotion-studio",
+  "version": "1.0.0",
+  "description": "AI-powered cinematic video ads — built with code, not clicks.",
+  "author": "Biena",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/admotion-studio"
+  },
+  "keywords": ["remotion", "video", "ai", "commercial", "react", "typescript", "tts", "motion-graphics"],
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render MyComp out/video.mp4",
+    "render": "npx remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.419",
+    "@remotion/transitions": "4.0.419",
+    "react": "^19",
+    "react-dom": "^19",
+    "remotion": "4.0.419"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config": "4.0.419",
+    "typescript": "^5.5",
+    "@types/react": "^19"
+  }
+}

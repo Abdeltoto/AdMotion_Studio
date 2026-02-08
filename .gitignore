@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+
+# Assets (generated — not versioned)
+public/*.mp4
+public/*.mp3
+public/*.jpg
+public/*.jpeg
+public/*.png
+public/*.svg
+public/*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment
+.env
+.env.local
+
+# Temp scripts
+*.tmp
